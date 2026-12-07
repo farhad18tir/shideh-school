@@ -1,0 +1,6 @@
+{
+  "name": "دبستان هوشمند شکوفه‌ها — Shokoufeh Smart School",
+  "description": "پلتفرم یکپارچه مدیریت آموزشی، ارتباط اولیا و یادگیری هوشمند ویژه دبستان دخترانه پایه‌های اول تا ششم",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
